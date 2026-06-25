@@ -97,6 +97,8 @@ hr-attrition-analysis/
 5. **Gender inclusion** — Leadership policies for female retention
 
 ---
+<img src="./[ssets/screenshot.png" alt="Project Dem](https://github.com/ANALYST-AHTESHAM/HR-Attributtion/blob/main/Dashboard-1.png)" width="500">
+
 
 ## 👤 Author
 
